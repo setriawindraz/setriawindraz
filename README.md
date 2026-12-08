@@ -11,12 +11,7 @@ focus on defi protocol testing, mathematical invariants, and smart contract edge
 - smart contract edge cases (proxy storage collisions, signature replay, access control bypasses)
 
 #### tech stack
-![solidity](https://img.shields.io/badge/solidity-black?style=flat-square)
-![foundry](https://img.shields.io/badge/foundry-orange?style=flat-square)
-![slither](https://img.shields.io/badge/slither-blueviolet?style=flat-square)
-![halmos](https://img.shields.io/badge/halmos-blue?style=flat-square)
-![echidna](https://img.shields.io/badge/echidna-red?style=flat-square)
-![mythril](https://img.shields.io/badge/mythril-black?style=flat-square)
+`solidity` `foundry` `slither` `halmos` `echidna` `mythril`
 
 #### core workflow
 ```text
